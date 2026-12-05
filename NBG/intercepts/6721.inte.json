@@ -1,72 +1,292 @@
 {
-		"Ar40":{
-				"error":10.2908,
-				"error_type":"SEM",
-				"filter_outliers_dict":{
-						"filter_outliers":true,
-						"iterations":2
-						},
-				"fit":"linear",
-				"value":3913.1395342158376
-				},
-		"Ar39":{
-				"error":3.558,
-				"error_type":"SEM",
-				"filter_outliers_dict":{
-						"filter_outliers":true,
-						"iterations":2
-						},
-				"fit":"linear",
-				"value":95.946298300178526
-				},
-		"Ar37":{
-				"error":5.1938,
-				"error_type":"SEM",
-				"filter_outliers_dict":{
-						"filter_outliers":true,
-						"iterations":2
-						},
-				"fit":"linear",
-				"value":428.28875374146912
-				},
-		"Ar36":{
-				"error":1.2553,
-				"error_type":"SEM",
-				"filter_outliers_dict":{
-						"filter_outliers":true,
-						"iterations":2
-						},
-				"fit":"linear",
-				"value":87.3009348245234
-				},
-		"Ar38":{
-				"error":2.5021,
-				"error_type":"SEM",
-				"filter_outliers_dict":{
-						"filter_outliers":true,
-						"iterations":2
-						},
-				"fit":"linear",
-				"value":23.442898277370595
-				},
-		"Ar36b":{
-				"error":2.5234,
-				"error_type":"SEM",
-				"filter_outliers_dict":{
-						"filter_outliers":true,
-						"iterations":2
-						},
-				"fit":"linear",
-				"value":51.529345764012156
-				},
-		"Ar39b":{
-				"error":2.5049,
-				"error_type":"SEM",
-				"filter_outliers_dict":{
-						"filter_outliers":true,
-						"iterations":2
-						},
-				"fit":"linear",
-				"value":72.835616911050693
-				}
-		}
+    "Ar36": {
+        "error": 1.062328837433914,
+        "error_type": "SEM",
+        "filter_outliers_dict": {
+            "filter_outliers": true,
+            "iterations": 2,
+            "std_devs": 2,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
+        },
+        "fit": "linear",
+        "fn": 270,
+        "include_baseline_error": false,
+        "n": 290,
+        "outlier_excluded": [
+            256,
+            1,
+            10,
+            11,
+            23,
+            282,
+            38,
+            167,
+            169,
+            178,
+            53,
+            188,
+            192,
+            78,
+            89,
+            99,
+            244,
+            116,
+            117,
+            251
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 88.07991517506467
+    },
+    "Ar36b": {
+        "error": 0.8715071130410585,
+        "error_type": "SEM",
+        "filter_outliers_dict": {
+            "filter_outliers": true,
+            "iterations": 2,
+            "std_devs": 2,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
+        },
+        "fit": "linear",
+        "fn": 266,
+        "include_baseline_error": false,
+        "n": 290,
+        "outlier_excluded": [
+            1,
+            270,
+            14,
+            18,
+            275,
+            23,
+            151,
+            282,
+            29,
+            157,
+            285,
+            158,
+            164,
+            168,
+            48,
+            179,
+            182,
+            186,
+            202,
+            209,
+            210,
+            213,
+            230,
+            244
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 60.80711197656889
+    },
+    "Ar37": {
+        "error": 3.0145107035816086,
+        "error_type": "SEM",
+        "filter_outliers_dict": {
+            "filter_outliers": true,
+            "iterations": 2,
+            "std_devs": 2,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
+        },
+        "fit": "linear",
+        "fn": 248,
+        "include_baseline_error": false,
+        "n": 290,
+        "outlier_excluded": [
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            265,
+            146,
+            147,
+            148,
+            149,
+            22,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            243
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 449.77046128263424
+    },
+    "Ar38": {
+        "error": 0.5704762956570424,
+        "error_type": "SEM",
+        "filter_outliers_dict": {
+            "filter_outliers": true,
+            "iterations": 2,
+            "std_devs": 2,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
+        },
+        "fit": "linear",
+        "fn": 265,
+        "include_baseline_error": false,
+        "n": 290,
+        "outlier_excluded": [
+            0,
+            262,
+            8,
+            267,
+            12,
+            141,
+            279,
+            280,
+            151,
+            27,
+            164,
+            38,
+            52,
+            60,
+            68,
+            90,
+            91,
+            93,
+            94,
+            100,
+            231,
+            233,
+            239,
+            245,
+            126
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 29.7928706186362
+    },
+    "Ar39": {
+        "error": 2.1783533240283286,
+        "error_type": "SEM",
+        "filter_outliers_dict": {
+            "filter_outliers": true,
+            "iterations": 2,
+            "std_devs": 2,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
+        },
+        "fit": "linear",
+        "fn": 269,
+        "include_baseline_error": false,
+        "n": 290,
+        "outlier_excluded": [
+            256,
+            140,
+            145,
+            276,
+            280,
+            154,
+            156,
+            157,
+            284,
+            288,
+            181,
+            182,
+            191,
+            193,
+            207,
+            208,
+            210,
+            216,
+            224,
+            103,
+            111
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 94.69867813302474
+    },
+    "Ar39b": {
+        "error": 2.5049,
+        "error_type": "SEM",
+        "filter_outliers_dict": {
+            "filter_outliers": true,
+            "iterations": 2
+        },
+        "fit": "linear",
+        "value": 72.83561691105069
+    },
+    "Ar40": {
+        "error": 9.224402212476008,
+        "error_type": "SEM",
+        "filter_outliers_dict": {
+            "filter_outliers": true,
+            "iterations": 2,
+            "std_devs": 2,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
+        },
+        "fit": "linear",
+        "fn": 262,
+        "include_baseline_error": false,
+        "n": 290,
+        "outlier_excluded": [
+            129,
+            2,
+            1,
+            4,
+            132,
+            7,
+            8,
+            9,
+            12,
+            271,
+            281,
+            28,
+            286,
+            288,
+            289,
+            37,
+            168,
+            177,
+            50,
+            184,
+            194,
+            196,
+            215,
+            103,
+            235,
+            113,
+            249,
+            122
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 3888.943558681043
+    }
+}
